@@ -24,19 +24,17 @@ I am an undergraduate Computer Science student at the **University of Swat, Paki
 
 ---
 
-### Featured Projects
+### Featured Project
 
-1. **[Excel Analytics Dashboards](https://github.com/arifkhan0091/excel-analytics-dashboards)** *(Independent Practice)*
-   Two interactive Excel dashboards built using Power Query, PivotTables, Slicers, Timelines, and dynamic lookup/aggregation formulas.
+**[College Management System (`GDC-Madyan`)](https://github.com/arifkhan0091/GDC-Madyan)** *(Academic Software Project — 3rd Position at College Exhibition)*
+- Full-stack academic management platform built for **Government Degree College Madyan** using **C#, ASP.NET Core MVC (`.NET 10`), PostgreSQL, Entity Framework Core, and Bootstrap**.
+- Includes role-based portals (Admin, HOD, Teacher, Student, Accountant), automated timetable & exam scheduling with clash detection, live Chart.js analytics, and Excel (`ClosedXML`) / PDF (`QuestPDF`) reporting.
 
-2. **[Power BI Mobile Sales Dashboard](https://github.com/arifkhan0091/powerbi-mobile-sales-dashboard)** *(Tutorial-Based Learning Project)*
-   My first Power BI dashboard, developed while following a guided learning tutorial to practice Power Query cleaning, data modeling, DAX calculated columns/measures, and `MTD`/`QTD`/`YTD` reporting.
+### Additional Hands-On Data & BI Practice
 
-3. **[SQL Data Analytics Practice](https://github.com/arifkhan0091/sql-data-analytics-practice)** *(Training Exercises)*
-   Organized SQL scripts covering table design, joins, aggregations, `CASE` logic, set operators, and subqueries.
-
-4. **[College Management System (`GDC-Madyan`)](https://github.com/arifkhan0091/GDC-Madyan)** *(Academic Software Project — 3rd Position at College Exhibition)*
-   Full-stack academic management platform built for **Government Degree College Madyan** using **C#, ASP.NET Core MVC (`.NET 10`), PostgreSQL, Entity Framework Core, and Bootstrap**, including multi-role portals, analytics charts, and Excel/PDF reporting.
+- **Excel Dashboards** *(2 Interactive Dashboards)* — Built using Power Query, PivotTables, Slicers, Timelines, Conditional Formatting, and lookup/conditional formulas.
+- **Power BI Mobile Sales Dashboard** *(Tutorial-Based Learning Project)* — My first Power BI dashboard, developed while following a guided learning tutorial to practice Power Query, data modeling, DAX basics, and `MTD`/`QTD`/`YTD` reporting.
+- **SQL Query Training** — Completed SQL exercises covering CRUD, constraints, aggregations, `GROUP BY`/`HAVING`, `CASE`, joins, set operators, and subqueries.
 
 ---
 
