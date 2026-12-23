@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" width="960" height="525" role="img" aria-label="Arif Ullah Khan — Data Analyst and BI Developer Profile Card">
+  <defs>
+    <linearGradient id="bgGradL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="55%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+    <linearGradient id="panelGradL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#f0f9ff" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="scanGradL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="hudClipL">
+      <rect x="28" y="68" width="308" height="364" rx="10" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .title { font-size: 12.5px; fill: #475569; }
+      .pill-text { font-size: 11px; fill: #0369a1; font-weight: 600; }
+      .cmd { font-size: 12px; fill: #0284c7; font-weight: 700; letter-spacing: 0.4px; }
+      .key { font-size: 12.5px; fill: #0369a1; font-weight: 700; }
+      .colon { font-size: 12.5px; fill: #94a3b8; }
+      .val { font-size: 12.5px; fill: #0f172a; }
+      .hud-sub { font-size: 10px; fill: #0369a1; letter-spacing: 1.1px; font-weight: 700; }
+      .stat-k { font-size: 9.5px; fill: #0284c7; font-weight: 700; letter-spacing: 0.6px; }
+      .stat-v { font-size: 10.5px; fill: #0f172a; font-weight: 600; }
+      .tagline { font-size: 13px; fill: #475569; font-weight: 600; letter-spacing: 0.3px; }
+      .stack-txt { font-size: 11.5px; fill: #1e293b; font-weight: 600; }
+      .pulse { animation: pulseAnim 2.4s ease-in-out infinite; }
+      .scanline { animation: scanMove 4.5s ease-in-out infinite; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes scanMove {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(235px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .scanline { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="960" height="525" rx="16" fill="#ffffff" />
+
+  <!-- Main Terminal / HUD Window -->
+  <rect x="12" y="12" width="936" height="438" rx="14" fill="url(#bgGradL)" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.4" />
+
+  <!-- Top Bar -->
+  <circle cx="36" cy="33" r="5.8" fill="#ff5f56" />
+  <circle cx="55" cy="33" r="5.8" fill="#ffbd2e" />
+  <circle cx="74" cy="33" r="5.8" fill="#27c93f" />
+  <text x="96" y="37" class="mono title">arif@swat: ~/analytics-profile.sh</text>
+
+  <rect x="698" y="21" width="232" height="23" rx="11.5" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.4" stroke-width="1" />
+  <circle cx="714" cy="32.5" r="3.5" fill="#0284c7" class="pulse" />
+  <text x="725" y="36.5" class="mono pill-text">BS CS (7th Sem) • CGPA 3.54</text>
+
+  <line x1="12" y1="53" x2="948" y2="53" stroke="#0284c7" stroke-opacity="0.2" stroke-width="1" />
+
+  <!-- Left Panel: Wireframe Portrait HUD -->
+  <rect x="28" y="68" width="308" height="364" rx="10" fill="url(#panelGradL)" stroke="#0284c7" stroke-opacity="0.3" stroke-width="1.1" />
+
+  <g clip-path="url(#hudClipL)">
+    <g stroke="#0284c7" stroke-opacity="0.09" stroke-width="1">
+      <line x1="28" y1="100" x2="336" y2="100" />
+      <line x1="28" y1="132" x2="336" y2="132" />
+      <line x1="28" y1="164" x2="336" y2="164" />
+      <line x1="28" y1="196" x2="336" y2="196" />
+      <line x1="28" y1="228" x2="336" y2="228" />
+      <line x1="28" y1="260" x2="336" y2="260" />
+      <line x1="28" y1="292" x2="336" y2="292" />
+      <line x1="28" y1="324" x2="336" y2="324" />
+      <line x1="90" y1="68" x2="90" y2="352" />
+      <line x1="152" y1="68" x2="152" y2="352" />
+      <line x1="214" y1="68" x2="214" y2="352" />
+      <line x1="276" y1="68" x2="276" y2="352" />
+    </g>
+
+    <rect x="28" y="76" width="308" height="28" fill="url(#scanGradL)" class="scanline" />
+
+    <path d="M40 94 L40 80 L54 80 M310 80 L324 80 L324 94 M40 326 L40 340 L54 340 M310 340 L324 340 L324 326" fill="none" stroke="#0284c7" stroke-opacity="0.5" stroke-width="1.4" />
+
+    <!-- Wireframe Portrait Silhouette (Suit & Tie) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="182" cy="186" r="88" stroke="#0284c7" stroke-opacity="0.18" stroke-dasharray="4 6" stroke-width="1.2" />
+      <path d="M74 342 C82 292 114 272 148 263 L164 295 L182 325 L200 295 L216 263 C250 272 282 292 290 342" stroke="#0369a1" stroke-width="1.7" />
+      <path d="M148 263 L164 252 L182 276 L200 252 L216 263" stroke="#334155" stroke-opacity="0.85" stroke-width="1.4" />
+      <path d="M161 255 L154 282 L182 325 L210 282 L203 255" stroke="#0284c7" stroke-opacity="0.7" stroke-width="1.2" />
+      <path d="M176 274 L188 274 L185 288 L190 320 L182 332 L174 320 L179 288 Z" stroke="#0369a1" stroke-width="1.5" fill="#0284c7" fill-opacity="0.15" />
+      <path d="M167 236 L167 254 M197 236 L197 254" stroke="#0369a1" stroke-width="1.5" />
+      <path d="M144 176 C144 214 159 239 182 241 C205 239 220 214 220 176" stroke="#0284c7" stroke-width="1.8" />
+      <path d="M144 176 C137 176 137 195 144 198 M220 176 C227 176 227 195 220 198" stroke="#0369a1" stroke-width="1.3" />
+      <path d="M143 176 C138 148 146 121 168 113 C186 106 211 112 221 131 C226 144 225 162 221 176" stroke="#0284c7" stroke-width="1.8" />
+      <path d="M150 144 C166 132 194 130 214 143 M158 127 C176 119 197 121 212 132" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.2" />
+      <path d="M156 168 Q165 164 173 167 M191 167 Q199 164 208 168" stroke="#1e293b" stroke-opacity="0.85" stroke-width="1.4" />
+      <ellipse cx="165" cy="177" rx="6" ry="3.2" stroke="#0284c7" stroke-width="1.3" />
+      <ellipse cx="199" cy="177" rx="6" ry="3.2" stroke="#0284c7" stroke-width="1.3" />
+      <circle cx="165" cy="177" r="1.4" fill="#0284c7" />
+      <circle cx="199" cy="177" r="1.4" fill="#0284c7" />
+      <path d="M182 178 L180 196 L186 198" stroke="#0369a1" stroke-opacity="0.85" stroke-width="1.2" />
+      <path d="M170 208 Q182 204 194 208" stroke="#0284c7" stroke-opacity="0.75" stroke-width="1.3" />
+      <path d="M174 214 Q182 217 190 214" stroke="#334155" stroke-opacity="0.8" stroke-width="1.3" />
+      <path d="M151 206 C158 225 170 234 182 235 C194 234 206 225 213 206" stroke="#0284c7" stroke-opacity="0.45" stroke-dasharray="3 3" stroke-width="1.1" />
+    </g>
+  </g>
+
+  <line x1="40" y1="352" x2="324" y2="352" stroke="#0284c7" stroke-opacity="0.22" stroke-width="1" />
+  <text x="42" y="369" class="mono hud-sub">DATA &amp; BI PROFILE // SWAT, PK</text>
+
+  <rect x="40" y="378" width="88" height="42" rx="6" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.3" stroke-width="1" />
+  <text x="50" y="394" class="mono stat-k">EXCEL</text>
+  <text x="50" y="410" class="sans stat-v">2 Dashboards</text>
+
+  <rect x="138" y="378" width="88" height="42" rx="6" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.3" stroke-width="1" />
+  <text x="148" y="394" class="mono stat-k">SQL</text>
+  <text x="148" y="410" class="sans stat-v">Query Trained</text>
+
+  <rect x="236" y="378" width="88" height="42" rx="6" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.3" stroke-width="1" />
+  <text x="246" y="394" class="mono stat-k">POWER BI</text>
+  <text x="246" y="410" class="sans stat-v">DAX &amp; Model</text>
+
+  <!-- Right Panel: Terminal Readout -->
+  <text x="362" y="88" class="mono cmd">$ cat profile.txt</text>
+
+  <text x="362" y="114" class="mono key">Name</text>
+  <text x="470" y="114" class="mono colon">:</text>
+  <text x="486" y="114" class="mono val">Arif Ullah Khan</text>
+
+  <text x="362" y="136" class="mono key">Degree</text>
+  <text x="470" y="136" class="mono colon">:</text>
+  <text x="486" y="136" class="mono val">BS Computer Science (7th Semester)</text>
+
+  <text x="362" y="158" class="mono key">University</text>
+  <text x="470" y="158" class="mono colon">:</text>
+  <text x="486" y="158" class="mono val">University of Swat, Pakistan</text>
+
+  <text x="362" y="180" class="mono key">Goal</text>
+  <text x="470" y="180" class="mono colon">:</text>
+  <text x="486" y="180" class="mono val">Data Analyst / BI Developer</text>
+
+  <text x="362" y="202" class="mono key">Languages</text>
+  <text x="470" y="202" class="mono colon">:</text>
+  <text x="486" y="202" class="mono val">Torwali (Native) • Pashto • Urdu • English</text>
+
+  <line x1="362" y1="216" x2="926" y2="216" stroke="#0284c7" stroke-opacity="0.2" stroke-dasharray="4 4" stroke-width="1" />
+
+  <text x="362" y="238" class="mono cmd">$ skills --verified</text>
+
+  <text x="362" y="262" class="mono key">Excel</text>
+  <text x="470" y="262" class="mono colon">:</text>
+  <text x="486" y="262" class="mono val">Power Query, PivotTables, Slicers, Dashboards</text>
+
+  <text x="362" y="284" class="mono key">SQL</text>
+  <text x="470" y="284" class="mono colon">:</text>
+  <text x="486" y="284" class="mono val">Joins, GROUP BY/HAVING, CASE, Subqueries</text>
+
+  <text x="362" y="306" class="mono key">Power BI</text>
+  <text x="470" y="306" class="mono colon">:</text>
+  <text x="486" y="306" class="mono val">Modeling, Relationships, DAX, MTD/QTD/YTD</text>
+
+  <text x="362" y="328" class="mono key">CS / Dev</text>
+  <text x="470" y="328" class="mono colon">:</text>
+  <text x="486" y="328" class="mono val">C#, ASP.NET Core MVC, PostgreSQL, EF Core</text>
+
+  <text x="362" y="350" class="mono key">Learning</text>
+  <text x="470" y="350" class="mono colon">:</text>
+  <text x="486" y="350" class="mono val">Python Basics (Next: NumPy, Pandas, Seaborn)</text>
+
+  <line x1="362" y1="364" x2="926" y2="364" stroke="#0284c7" stroke-opacity="0.2" stroke-dasharray="4 4" stroke-width="1" />
+
+  <text x="362" y="386" class="mono cmd">$ featured --work</text>
+
+  <text x="362" y="408" class="mono key">GDC-Madyan</text>
+  <text x="470" y="408" class="mono colon">:</text>
+  <text x="486" y="408" class="mono val">College Management System (3rd @ Exhibition)</text>
+
+  <text x="362" y="429" class="mono key">LinkedIn</text>
+  <text x="470" y="429" class="mono colon">:</text>
+  <text x="486" y="429" class="mono val">linkedin.com/in/arif-ullah-khan-347967314</text>
+
+  <!-- Bottom Role Tagline + Tech Stack Pills -->
+  <text x="480" y="472" text-anchor="middle" class="sans tagline">Data Analytics  •  Business Intelligence  •  SQL &amp; Excel  •  ASP.NET Core MVC</text>
+
+  <g transform="translate(115, 486)">
+    <rect x="0" y="0" width="94" height="26" rx="13" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.35" />
+    <circle cx="16" cy="13" r="4" fill="#16a34a" />
+    <text x="27" y="17" class="sans stack-txt">Excel</text>
+
+    <rect x="106" y="0" width="84" height="26" rx="13" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.35" />
+    <circle cx="122" cy="13" r="4" fill="#0284c7" />
+    <text x="133" y="17" class="sans stack-txt">SQL</text>
+
+    <rect x="202" y="0" width="112" height="26" rx="13" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.35" />
+    <circle cx="218" cy="13" r="4" fill="#eab308" />
+    <text x="229" y="17" class="sans stack-txt">Power BI</text>
+
+    <rect x="326" y="0" width="124" height="26" rx="13" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.35" />
+    <circle cx="342" cy="13" r="4" fill="#2563eb" />
+    <text x="353" y="17" class="sans stack-txt">PostgreSQL</text>
+
+    <rect x="462" y="0" width="126" height="26" rx="13" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.35" />
+    <circle cx="478" cy="13" r="4" fill="#7c3aed" />
+    <text x="489" y="17" class="sans stack-txt">C# / .NET 10</text>
+
+    <rect x="600" y="0" width="144" height="26" rx="13" fill="#f0f9ff" stroke="#0284c7" stroke-opacity="0.35" />
+    <circle cx="616" cy="13" r="4" fill="#0891b2" />
+    <text x="627" y="17" class="sans stack-txt">Python (Learning)</text>
+  </g>
+</svg>
